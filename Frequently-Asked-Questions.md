@@ -28,3 +28,5 @@ Welcome to Minds most frequently asked questions. This is a good place to start 
 3. **What is Bitcoin?**
 
 3. **How can I contribute or help?**
+
+3. ***Where do I sign up for the Deep Network Crew?*
