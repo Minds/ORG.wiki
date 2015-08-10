@@ -13,16 +13,16 @@ Welcome to Minds most frequently asked questions. This is a good place to start 
 
 3. Is Minds somehow affiliated with hacker groups and Anonymous?
 
-7 How do I use Minds? 
+3. How do I use Minds? 
 
-8 Is there a mobile and a desktop version of Minds?
+3. Is there a mobile and a desktop version of Minds?
 
-9 Can my Facebook and other social network friends see my Minds profile?
+3. Can my Facebook and other social network friends see my Minds profile?
 
- How do I invite my friends to Minds?
+3. How do I invite my friends to Minds?
 
-11 What is the Minds Boost system and how does it work?
+3. What is the Minds Boost system and how does it work?
 
-12 What is Bitcoin?
+3. What is Bitcoin?
 
 
