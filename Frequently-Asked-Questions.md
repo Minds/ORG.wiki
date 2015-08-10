@@ -1,6 +1,8 @@
 
 Welcome to Minds most frequently asked questions. This is a good place to start your search for answers.
 
+3. **What is Minds?**
+
 3. **Is Minds open-source?**
 
 3. **Where can I find the source-code?**
